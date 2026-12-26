@@ -1,0 +1,16 @@
+{
+  "version": "0.2.1",
+  "mode": "inspect",
+  "configs": [
+    "/home/claude/scan50/cfg/_mastra_mcp-docs-server.json"
+  ],
+  "servers": [
+    "_mastra_mcp-docs-server"
+  ],
+  "tools_seen": 8,
+  "protocols": {
+    "_mastra_mcp-docs-server": "2026-07-28"
+  },
+  "findings": [],
+  "notes": []
+}

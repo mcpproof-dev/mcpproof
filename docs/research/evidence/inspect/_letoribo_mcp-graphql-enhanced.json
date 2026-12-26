@@ -1,0 +1,16 @@
+{
+  "version": "0.2.1",
+  "mode": "inspect",
+  "configs": [
+    "/home/claude/scan50/cfg/_letoribo_mcp-graphql-enhanced.json"
+  ],
+  "servers": [
+    "_letoribo_mcp-graphql-enhanced"
+  ],
+  "tools_seen": 2,
+  "protocols": {
+    "_letoribo_mcp-graphql-enhanced": "2025-11-25"
+  },
+  "findings": [],
+  "notes": []
+}

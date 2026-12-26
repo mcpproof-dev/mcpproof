@@ -1,0 +1,16 @@
+{
+  "version": "0.2.1",
+  "mode": "probe",
+  "configs": [
+    "/home/claude/scan50/cfg/_ui5_mcp-server.json"
+  ],
+  "servers": [
+    "_ui5_mcp-server"
+  ],
+  "tools_seen": 10,
+  "protocols": {
+    "_ui5_mcp-server": "2025-11-25"
+  },
+  "findings": [],
+  "notes": []
+}

@@ -1,0 +1,16 @@
+{
+  "version": "0.2.1",
+  "mode": "inspect",
+  "configs": [
+    "/home/claude/scan50/cfg/_hubspot_mcp-server.json"
+  ],
+  "servers": [
+    "_hubspot_mcp-server"
+  ],
+  "tools_seen": 21,
+  "protocols": {
+    "_hubspot_mcp-server": "2025-11-25"
+  },
+  "findings": [],
+  "notes": []
+}

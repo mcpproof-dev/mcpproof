@@ -1,0 +1,16 @@
+{
+  "version": "0.2.1",
+  "mode": "inspect",
+  "configs": [
+    "/home/claude/scan50/cfg/kubernetes-mcp-server.json"
+  ],
+  "servers": [
+    "kubernetes-mcp-server"
+  ],
+  "tools_seen": 21,
+  "protocols": {
+    "kubernetes-mcp-server": "2026-07-28"
+  },
+  "findings": [],
+  "notes": []
+}

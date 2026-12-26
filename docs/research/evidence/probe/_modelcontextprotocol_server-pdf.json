@@ -1,0 +1,18 @@
+{
+  "version": "0.2.1",
+  "mode": "probe",
+  "configs": [
+    "/home/claude/scan50/cfg/_modelcontextprotocol_server-pdf.json"
+  ],
+  "servers": [
+    "_modelcontextprotocol_server-pdf"
+  ],
+  "tools_seen": 9,
+  "protocols": {
+    "_modelcontextprotocol_server-pdf": "2025-11-25"
+  },
+  "findings": [],
+  "notes": [
+    "_modelcontextprotocol_server-pdf: stopped calling poll_pdf_commands after 2 calls in a row got no reply within 15s, so not every test input was tried on them"
+  ]
+}

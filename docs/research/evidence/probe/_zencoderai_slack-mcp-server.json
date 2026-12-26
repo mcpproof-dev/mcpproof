@@ -1,0 +1,16 @@
+{
+  "version": "0.2.1",
+  "mode": "probe",
+  "configs": [
+    "/home/claude/scan50/cfg/_zencoderai_slack-mcp-server.json"
+  ],
+  "servers": [
+    "_zencoderai_slack-mcp-server"
+  ],
+  "tools_seen": 8,
+  "protocols": {
+    "_zencoderai_slack-mcp-server": "2025-06-18"
+  },
+  "findings": [],
+  "notes": []
+}

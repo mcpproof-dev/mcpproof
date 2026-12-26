@@ -1,0 +1,16 @@
+{
+  "version": "0.2.1",
+  "mode": "probe",
+  "configs": [
+    "/home/claude/scan50/cfg/chrome-devtools-mcp.json"
+  ],
+  "servers": [
+    "chrome-devtools-mcp"
+  ],
+  "tools_seen": 37,
+  "protocols": {
+    "chrome-devtools-mcp": "2025-11-25"
+  },
+  "findings": [],
+  "notes": []
+}

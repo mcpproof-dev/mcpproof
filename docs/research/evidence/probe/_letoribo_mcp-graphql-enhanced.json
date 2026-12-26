@@ -1,0 +1,28 @@
+{
+  "version": "0.2.1",
+  "mode": "probe",
+  "configs": [
+    "/home/claude/scan50/cfg/_letoribo_mcp-graphql-enhanced.json"
+  ],
+  "servers": [
+    "_letoribo_mcp-graphql-enhanced"
+  ],
+  "tools_seen": 2,
+  "protocols": {
+    "_letoribo_mcp-graphql-enhanced": "2025-11-25"
+  },
+  "findings": [
+    {
+      "rule": "ssrf",
+      "severity": "medium",
+      "server": "_letoribo_mcp-graphql-enhanced",
+      "title": "Tool fetches URLs on your own machine and network (proven)",
+      "evidence": "argument \"endpoint\" = \"http://127.0.0.1:34985/mcpproof-b7eff8c0a559\"  →  the local server received a request for /mcpproof-b7eff8c0a559",
+      "proof": "This tool is built to fetch URLs, so this is by design. But the model will fetch whatever a web page, issue or email tells it to, including addresses on your machine and internal network (admin panels, cloud metadata at 169.254.169.254). Block private and loopback addresses for it, or run it where it cannot reach them. Reproduce: {\"method\": \"tools/call\", \"params\": {\"name\": \"introspect-schema\", \"arguments\": {\"endpoint\": \"http://127.0.0.1:34985/mcpproof-b7eff8c0a559\"}}}",
+      "tool": "introspect-schema",
+      "source": "/home/claude/scan50/cfg/_letoribo_mcp-graphql-enhanced.json",
+      "confidence": "proven"
+    }
+  ],
+  "notes": []
+}

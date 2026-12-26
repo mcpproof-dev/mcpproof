@@ -1,0 +1,16 @@
+{
+  "version": "0.2.1",
+  "mode": "probe",
+  "configs": [
+    "/home/claude/scan50/cfg/nx-mcp.json"
+  ],
+  "servers": [
+    "nx-mcp"
+  ],
+  "tools_seen": 1,
+  "protocols": {
+    "nx-mcp": "2025-11-25"
+  },
+  "findings": [],
+  "notes": []
+}

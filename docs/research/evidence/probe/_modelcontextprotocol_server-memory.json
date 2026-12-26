@@ -1,0 +1,16 @@
+{
+  "version": "0.2.1",
+  "mode": "probe",
+  "configs": [
+    "/home/claude/scan50/cfg/_modelcontextprotocol_server-memory.json"
+  ],
+  "servers": [
+    "_modelcontextprotocol_server-memory"
+  ],
+  "tools_seen": 9,
+  "protocols": {
+    "_modelcontextprotocol_server-memory": "2026-07-28"
+  },
+  "findings": [],
+  "notes": []
+}

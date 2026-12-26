@@ -1,0 +1,16 @@
+{
+  "version": "0.2.1",
+  "mode": "inspect",
+  "configs": [
+    "/home/claude/scan50/cfg/_processon_mcp-server-processon-node.json"
+  ],
+  "servers": [
+    "_processon_mcp-server-processon-node"
+  ],
+  "tools_seen": 2,
+  "protocols": {
+    "_processon_mcp-server-processon-node": "2024-11-05"
+  },
+  "findings": [],
+  "notes": []
+}

@@ -1,0 +1,43 @@
+name: "mcpproof"
+description: "Scan MCP config files for security problems it can prove."
+branding:
+  icon: "shield"
+  color: "blue"
+inputs:
+  configs:
+    description: "Space-separated MCP config files to scan. Missing files are skipped."
+    default: ".mcp.json .cursor/mcp.json .vscode/mcp.json"
+  fail-on:
+    description: "Fail the check at or above this severity: low, medium, high or critical."
+    default: "high"
+  sarif:
+    description: "Where to write the SARIF report for GitHub code scanning."
+    default: "mcpproof.sarif"
+runs:
+  using: "composite"
+  steps:
+    - uses: actions/setup-python@v5
+      with:
+        python-version: "3.12"
+    - name: Scan MCP configs
+      shell: bash
+      env:
+        CONFIGS: ${{ inputs.configs }}
+        FAIL_ON: ${{ inputs.fail-on }}
+        SARIF: ${{ inputs.sarif }}
+        SCANNER: ${{ github.action_path }}/mcpproof.py
+      run: |
+        case "$FAIL_ON" in low|medium|high|critical) ;; *) echo "fail-on must be low, medium, high or critical"; exit 2;; esac
+        files=()
+        for f in $CONFIGS; do [ -f "$f" ] && files+=("$f"); done
+        if [ ${#files[@]} -eq 0 ]; then
+          echo "No MCP config files found."
+          # Still write an empty report, so a following upload-sarif step has a file to upload.
+          empty="$(mktemp)"; echo '{}' > "$empty"
+          python "$SCANNER" config "$empty" --format sarif > "$SARIF"; rm -f "$empty"
+          exit 0
+        fi
+        status=0
+        python "$SCANNER" config "${files[@]}" --format sarif --fail-on "$FAIL_ON" > "$SARIF" || status=$?
+        python "$SCANNER" config "${files[@]}" --fail-on critical || true
+        exit $status

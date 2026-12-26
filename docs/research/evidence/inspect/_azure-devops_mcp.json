@@ -1,0 +1,16 @@
+{
+  "version": "0.2.1",
+  "mode": "inspect",
+  "configs": [
+    "/home/claude/scan50/cfg/_azure-devops_mcp.json"
+  ],
+  "servers": [
+    "_azure-devops_mcp"
+  ],
+  "tools_seen": 44,
+  "protocols": {
+    "_azure-devops_mcp": "2025-11-25"
+  },
+  "findings": [],
+  "notes": []
+}

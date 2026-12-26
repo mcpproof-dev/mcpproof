@@ -1,0 +1,16 @@
+{
+  "version": "0.2.1",
+  "mode": "inspect",
+  "configs": [
+    "/home/claude/scan50/cfg/_notionhq_notion-mcp-server.json"
+  ],
+  "servers": [
+    "_notionhq_notion-mcp-server"
+  ],
+  "tools_seen": 24,
+  "protocols": {
+    "_notionhq_notion-mcp-server": "2025-11-25"
+  },
+  "findings": [],
+  "notes": []
+}

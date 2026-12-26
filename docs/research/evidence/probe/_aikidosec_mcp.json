@@ -1,0 +1,16 @@
+{
+  "version": "0.2.1",
+  "mode": "probe",
+  "configs": [
+    "/home/claude/scan50/cfg/_aikidosec_mcp.json"
+  ],
+  "servers": [
+    "_aikidosec_mcp"
+  ],
+  "tools_seen": 13,
+  "protocols": {
+    "_aikidosec_mcp": "2025-11-25"
+  },
+  "findings": [],
+  "notes": []
+}

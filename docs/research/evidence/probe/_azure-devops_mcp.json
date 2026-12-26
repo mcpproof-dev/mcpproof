@@ -1,0 +1,19 @@
+{
+  "version": "0.2.1",
+  "mode": "probe",
+  "configs": [
+    "/home/claude/scan50/cfg/_azure-devops_mcp.json"
+  ],
+  "servers": [
+    "_azure-devops_mcp"
+  ],
+  "tools_seen": 44,
+  "protocols": {
+    "_azure-devops_mcp": "2025-11-25"
+  },
+  "findings": [],
+  "notes": [
+    "_azure-devops_mcp: stopped calling core_list_project_teams, core_list_projects, core_get_identity_ids after 2 calls in a row got no reply within 15s, so not every test input was tried on them",
+    "_azure-devops_mcp: stopped probing after 3 tools in a row stopped answering; 27 tools were not probed (work, work_iteration_write, pipelines_build, pipelines_build_log, pipelines_definition and 22 more)"
+  ]
+}

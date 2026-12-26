@@ -1,0 +1,16 @@
+{
+  "version": "0.2.1",
+  "mode": "probe",
+  "configs": [
+    "/home/claude/scan50/cfg/_cnbcool_mcp-server.json"
+  ],
+  "servers": [
+    "_cnbcool_mcp-server"
+  ],
+  "tools_seen": 40,
+  "protocols": {
+    "_cnbcool_mcp-server": "2025-11-25"
+  },
+  "findings": [],
+  "notes": []
+}

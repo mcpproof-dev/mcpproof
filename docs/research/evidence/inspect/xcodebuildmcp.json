@@ -1,0 +1,16 @@
+{
+  "version": "0.2.1",
+  "mode": "inspect",
+  "configs": [
+    "/home/claude/scan50/cfg/xcodebuildmcp.json"
+  ],
+  "servers": [
+    "xcodebuildmcp"
+  ],
+  "tools_seen": 24,
+  "protocols": {
+    "xcodebuildmcp": "2025-11-25"
+  },
+  "findings": [],
+  "notes": []
+}

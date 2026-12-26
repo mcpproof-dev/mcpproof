@@ -1,0 +1,16 @@
+{
+  "version": "0.2.1",
+  "mode": "probe",
+  "configs": [
+    "/home/claude/scan50/cfg/_upstash_context7-mcp.json"
+  ],
+  "servers": [
+    "_upstash_context7-mcp"
+  ],
+  "tools_seen": 2,
+  "protocols": {
+    "_upstash_context7-mcp": "2026-07-28"
+  },
+  "findings": [],
+  "notes": []
+}

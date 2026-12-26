@@ -1,0 +1,16 @@
+{
+  "version": "0.2.1",
+  "mode": "inspect",
+  "configs": [
+    "/home/claude/scan50/cfg/agentation-mcp.json"
+  ],
+  "servers": [
+    "agentation-mcp"
+  ],
+  "tools_seen": 9,
+  "protocols": {
+    "agentation-mcp": "2025-11-25"
+  },
+  "findings": [],
+  "notes": []
+}

@@ -1,0 +1,18 @@
+{
+  "version": "0.2.1",
+  "mode": "probe",
+  "configs": [
+    "/home/claude/scan50/cfg/_tacticlaunch_mcp-linear.json"
+  ],
+  "servers": [
+    "_tacticlaunch_mcp-linear"
+  ],
+  "tools_seen": 198,
+  "protocols": {
+    "_tacticlaunch_mcp-linear": "2025-11-25"
+  },
+  "findings": [],
+  "notes": [
+    "_tacticlaunch_mcp-linear: linear_updateDocument used the limit of 100 probe calls per tool before every input was tried"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "version": "0.2.1",
+  "mode": "probe",
+  "configs": [
+    "/home/claude/scan50/cfg/mcp-vision-server.json"
+  ],
+  "servers": [
+    "mcp-vision-server"
+  ],
+  "tools_seen": 2,
+  "protocols": {
+    "mcp-vision-server": "2025-11-25"
+  },
+  "findings": [],
+  "notes": []
+}

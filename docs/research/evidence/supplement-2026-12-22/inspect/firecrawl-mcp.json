@@ -1,0 +1,16 @@
+{
+  "version": "0.2.1",
+  "mode": "inspect",
+  "configs": [
+    "/home/claude/scan50/cfg/firecrawl-mcp.json"
+  ],
+  "servers": [
+    "firecrawl-mcp"
+  ],
+  "tools_seen": 43,
+  "protocols": {
+    "firecrawl-mcp": "2025-11-25"
+  },
+  "findings": [],
+  "notes": []
+}

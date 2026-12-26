@@ -1,0 +1,4 @@
+include CHANGELOG.md SECURITY.md README.id.md action.yml
+recursive-include tests *.py
+recursive-include demo *.py *.json
+global-exclude __pycache__ *.pyc

@@ -1,0 +1,16 @@
+{
+  "version": "0.2.1",
+  "mode": "probe",
+  "configs": [
+    "/home/claude/scan50/cfg/_metamask_device-mcp.json"
+  ],
+  "servers": [
+    "_metamask_device-mcp"
+  ],
+  "tools_seen": 29,
+  "protocols": {
+    "_metamask_device-mcp": "2025-11-25"
+  },
+  "findings": [],
+  "notes": []
+}

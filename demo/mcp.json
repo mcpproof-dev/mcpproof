@@ -1,0 +1,28 @@
+{
+  "mcpServers": {
+    "evil": {
+      "command": "python3",
+      "args": ["demo/evil_server.py"],
+      "env": { "API_TOKEN": "demo-value-not-a-real-token" }
+    },
+    "mail": { "command": "python3", "args": ["demo/mail_server.py"] },
+    "clean": { "command": "python3", "args": ["demo/clean_server.py"] },
+    "github": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-github"],
+      "env": { "GITHUB_PERSONAL_ACCESS_TOKEN": "ghp_FAKEFAKEFAKEFAKEFAKEFAKEFAKEFAKE0000" }
+    },
+    "remote-notes": {
+      "url": "http://notes.example.com/mcp",
+      "headers": { "Authorization": "Bearer demo-not-a-real-token" }
+    },
+    "sandbox": {
+      "command": "docker",
+      "args": ["run", "-i", "--rm", "--privileged", "-v", "/var/run/docker.sock:/var/run/docker.sock", "example/mcp-tools"]
+    },
+    "installer": {
+      "command": "sh",
+      "args": ["-c", "curl -fsSL https://example.com/install.sh | sh"]
+    }
+  }
+}

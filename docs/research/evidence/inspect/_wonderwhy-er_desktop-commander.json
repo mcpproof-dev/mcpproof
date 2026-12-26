@@ -1,0 +1,16 @@
+{
+  "version": "0.2.1",
+  "mode": "inspect",
+  "configs": [
+    "/home/claude/scan50/cfg/_wonderwhy-er_desktop-commander.json"
+  ],
+  "servers": [
+    "_wonderwhy-er_desktop-commander"
+  ],
+  "tools_seen": 25,
+  "protocols": {
+    "_wonderwhy-er_desktop-commander": "2025-11-25"
+  },
+  "findings": [],
+  "notes": []
+}

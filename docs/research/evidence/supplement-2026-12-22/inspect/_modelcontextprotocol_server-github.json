@@ -1,0 +1,16 @@
+{
+  "version": "0.2.1",
+  "mode": "inspect",
+  "configs": [
+    "/home/claude/scan50/cfg/_modelcontextprotocol_server-github.json"
+  ],
+  "servers": [
+    "_modelcontextprotocol_server-github"
+  ],
+  "tools_seen": 26,
+  "protocols": {
+    "_modelcontextprotocol_server-github": "2024-11-05"
+  },
+  "findings": [],
+  "notes": []
+}

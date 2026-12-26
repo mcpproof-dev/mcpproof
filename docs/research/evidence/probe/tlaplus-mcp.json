@@ -1,0 +1,16 @@
+{
+  "version": "0.2.1",
+  "mode": "probe",
+  "configs": [
+    "/home/claude/scan50/cfg/tlaplus-mcp.json"
+  ],
+  "servers": [
+    "tlaplus-mcp"
+  ],
+  "tools_seen": 3,
+  "protocols": {
+    "tlaplus-mcp": "2025-11-25"
+  },
+  "findings": [],
+  "notes": []
+}

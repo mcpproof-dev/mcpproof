@@ -1,0 +1,16 @@
+{
+  "version": "0.2.1",
+  "mode": "inspect",
+  "configs": [
+    "/home/claude/scan50/cfg/_sveltejs_mcp.json"
+  ],
+  "servers": [
+    "_sveltejs_mcp"
+  ],
+  "tools_seen": 0,
+  "protocols": {},
+  "findings": [],
+  "notes": [
+    "_sveltejs_mcp: could not inspect (server exited: t (file:///opt/mcp50/_sveltejs_mcp/node_modules/@sveltejs/mcp/dist/handlers-C6KsHmHb.mjs:1406:10) at async get_sections (file:///opt/mcp50/_sveltejs_mcp/node_modules/@sveltejs/mcp/dist/handlers-C6KsHmHb.mjs:1414:19) at async Object.list_sections (file:///opt/mcp50/_sveltejs_mcp/node_…)"
+  ]
+}

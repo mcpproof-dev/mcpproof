@@ -1,0 +1,18 @@
+{
+  "version": "0.2.1",
+  "mode": "probe",
+  "configs": [
+    "/home/claude/scan50/cfg/_zereight_mcp-gitlab.json"
+  ],
+  "servers": [
+    "_zereight_mcp-gitlab"
+  ],
+  "tools_seen": 40,
+  "protocols": {
+    "_zereight_mcp-gitlab": "2025-11-25"
+  },
+  "findings": [],
+  "notes": [
+    "_zereight_mcp-gitlab: list_merge_requests used the limit of 100 probe calls per tool before every input was tried"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "version": "0.2.1",
+  "mode": "inspect",
+  "configs": [
+    "/home/claude/scan50/cfg/_modelcontextprotocol_server-everything.json"
+  ],
+  "servers": [
+    "_modelcontextprotocol_server-everything"
+  ],
+  "tools_seen": 23,
+  "protocols": {
+    "_modelcontextprotocol_server-everything": "2026-07-28"
+  },
+  "findings": [],
+  "notes": []
+}

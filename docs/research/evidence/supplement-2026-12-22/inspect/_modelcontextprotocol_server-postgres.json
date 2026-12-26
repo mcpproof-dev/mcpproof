@@ -1,0 +1,16 @@
+{
+  "version": "0.2.1",
+  "mode": "inspect",
+  "configs": [
+    "/home/claude/scan50/cfg/_modelcontextprotocol_server-postgres.json"
+  ],
+  "servers": [
+    "_modelcontextprotocol_server-postgres"
+  ],
+  "tools_seen": 1,
+  "protocols": {
+    "_modelcontextprotocol_server-postgres": "2024-11-05"
+  },
+  "findings": [],
+  "notes": []
+}

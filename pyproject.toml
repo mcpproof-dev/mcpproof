@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcpproof"
+version = "0.2.1"
+description = "MCP security scanner that only reports what it can prove"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+keywords = ["mcp", "model context protocol", "security", "scanner", "ai agents"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Topic :: Security",
+  "Environment :: Console",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/mcpproof-dev/mcpproof"
+Issues = "https://github.com/mcpproof-dev/mcpproof/issues"
+
+[project.scripts]
+mcpproof = "mcpproof:main"
+
+[tool.setuptools]
+py-modules = ["mcpproof"]

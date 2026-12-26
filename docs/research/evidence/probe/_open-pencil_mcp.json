@@ -1,0 +1,16 @@
+{
+  "version": "0.2.1",
+  "mode": "probe",
+  "configs": [
+    "/home/claude/scan50/cfg/_open-pencil_mcp.json"
+  ],
+  "servers": [
+    "_open-pencil_mcp"
+  ],
+  "tools_seen": 127,
+  "protocols": {
+    "_open-pencil_mcp": "2025-11-25"
+  },
+  "findings": [],
+  "notes": []
+}

@@ -1,0 +1,16 @@
+{
+  "version": "0.2.1",
+  "mode": "probe",
+  "configs": [
+    "/home/claude/scan50/cfg/_bytebase_dbhub.json"
+  ],
+  "servers": [
+    "_bytebase_dbhub"
+  ],
+  "tools_seen": 2,
+  "protocols": {
+    "_bytebase_dbhub": "2026-07-28"
+  },
+  "findings": [],
+  "notes": []
+}

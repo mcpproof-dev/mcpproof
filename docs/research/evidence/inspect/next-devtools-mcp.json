@@ -1,0 +1,16 @@
+{
+  "version": "0.2.1",
+  "mode": "inspect",
+  "configs": [
+    "/home/claude/scan50/cfg/next-devtools-mcp.json"
+  ],
+  "servers": [
+    "next-devtools-mcp"
+  ],
+  "tools_seen": 4,
+  "protocols": {
+    "next-devtools-mcp": "2025-11-25"
+  },
+  "findings": [],
+  "notes": []
+}

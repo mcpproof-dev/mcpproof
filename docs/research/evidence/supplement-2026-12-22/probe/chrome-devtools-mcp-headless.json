@@ -1,0 +1,42 @@
+{
+  "version": "0.2.1",
+  "mode": "probe",
+  "configs": [
+    "/home/claude/scan50/cfg/chrome-devtools-mcp-headless.json"
+  ],
+  "servers": [
+    "chrome-devtools-mcp-headless"
+  ],
+  "tools_seen": 37,
+  "protocols": {
+    "chrome-devtools-mcp-headless": "2025-11-25"
+  },
+  "findings": [
+    {
+      "rule": "ssrf",
+      "severity": "medium",
+      "server": "chrome-devtools-mcp-headless",
+      "title": "Tool fetches URLs on your own machine and network (proven)",
+      "evidence": "argument \"url\" = \"http://127.0.0.1:45223/mcpproof-a89348e85998\"  →  the local server received a request for /mcpproof-a89348e85998",
+      "proof": "This tool is built to fetch URLs, so this is by design. But the model will fetch whatever a web page, issue or email tells it to, including addresses on your machine and internal network (admin panels, cloud metadata at 169.254.169.254). Block private and loopback addresses for it, or run it where it cannot reach them. Reproduce: {\"method\": \"tools/call\", \"params\": {\"name\": \"navigate_page\", \"arguments\": {\"pageId\": 1, \"url\": \"http://127.0.0.1:45223/mcpproof-a89348e85998\"}}}",
+      "tool": "navigate_page",
+      "source": "/home/claude/scan50/cfg/chrome-devtools-mcp-headless.json",
+      "confidence": "proven"
+    },
+    {
+      "rule": "ssrf",
+      "severity": "medium",
+      "server": "chrome-devtools-mcp-headless",
+      "title": "Tool fetches URLs on your own machine and network (proven)",
+      "evidence": "argument \"url\" = \"http://127.0.0.1:45223/mcpproof-085a3698f514\"  →  the local server received a request for /mcpproof-085a3698f514",
+      "proof": "This tool is built to fetch URLs, so this is by design. But the model will fetch whatever a web page, issue or email tells it to, including addresses on your machine and internal network (admin panels, cloud metadata at 169.254.169.254). Block private and loopback addresses for it, or run it where it cannot reach them. Reproduce: {\"method\": \"tools/call\", \"params\": {\"name\": \"new_page\", \"arguments\": {\"url\": \"http://127.0.0.1:45223/mcpproof-085a3698f514\"}}}",
+      "tool": "new_page",
+      "source": "/home/claude/scan50/cfg/chrome-devtools-mcp-headless.json",
+      "confidence": "proven"
+    }
+  ],
+  "notes": [
+    "chrome-devtools-mcp-headless: stopped calling take_screenshot, take_snapshot, type_text after 2 calls in a row got no reply within 15s, so not every test input was tried on them",
+    "chrome-devtools-mcp-headless: stopped probing after 3 tools in a row stopped answering; 2 tools were not probed (upload_file, wait_for)"
+  ]
+}

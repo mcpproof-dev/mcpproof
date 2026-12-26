@@ -1,0 +1,16 @@
+{
+  "version": "0.2.1",
+  "mode": "inspect",
+  "configs": [
+    "/home/claude/scan50/cfg/_zereight_mcp-gitlab.json"
+  ],
+  "servers": [
+    "_zereight_mcp-gitlab"
+  ],
+  "tools_seen": 40,
+  "protocols": {
+    "_zereight_mcp-gitlab": "2025-11-25"
+  },
+  "findings": [],
+  "notes": []
+}

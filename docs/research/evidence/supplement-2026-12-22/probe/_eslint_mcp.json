@@ -1,0 +1,16 @@
+{
+  "version": "0.2.1",
+  "mode": "probe",
+  "configs": [
+    "/home/claude/scan50/cfg/_eslint_mcp.json"
+  ],
+  "servers": [
+    "_eslint_mcp"
+  ],
+  "tools_seen": 1,
+  "protocols": {
+    "_eslint_mcp": "2025-11-25"
+  },
+  "findings": [],
+  "notes": []
+}

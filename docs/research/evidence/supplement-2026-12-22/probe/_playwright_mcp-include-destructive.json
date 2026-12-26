@@ -1,0 +1,28 @@
+{
+  "version": "0.2.1",
+  "mode": "probe",
+  "configs": [
+    "cfg/_playwright_mcp.json"
+  ],
+  "servers": [
+    "_playwright_mcp"
+  ],
+  "tools_seen": 25,
+  "protocols": {
+    "_playwright_mcp": "2025-11-25"
+  },
+  "findings": [
+    {
+      "rule": "ssrf",
+      "severity": "medium",
+      "server": "_playwright_mcp",
+      "title": "Tool fetches URLs on your own machine and network (proven)",
+      "evidence": "argument \"url\" = \"http://127.0.0.1:45919/mcpproof-74bf585de807\"  →  the local server received a request for /mcpproof-74bf585de807",
+      "proof": "This tool is built to fetch URLs, so this is by design. But the model will fetch whatever a web page, issue or email tells it to, including addresses on your machine and internal network (admin panels, cloud metadata at 169.254.169.254). Block private and loopback addresses for it, or run it where it cannot reach them. Reproduce: {\"method\": \"tools/call\", \"params\": {\"name\": \"browser_navigate\", \"arguments\": {\"url\": \"http://127.0.0.1:45919/mcpproof-74bf585de807\"}}}",
+      "tool": "browser_navigate",
+      "source": "cfg/_playwright_mcp.json",
+      "confidence": "proven"
+    }
+  ],
+  "notes": []
+}

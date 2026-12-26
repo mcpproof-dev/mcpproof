@@ -1,0 +1,16 @@
+{
+  "version": "0.2.1",
+  "mode": "inspect",
+  "configs": [
+    "/home/claude/scan50/cfg/slack-mcp-server.json"
+  ],
+  "servers": [
+    "slack-mcp-server"
+  ],
+  "tools_seen": 0,
+  "protocols": {},
+  "findings": [],
+  "notes": [
+    "slack-mcp-server: could not inspect (server exited: t Object.execFileSync (node:child_process:952:15) at Object.<anonymous> (/opt/mcp50/slack-mcp-server/node_modules/slack-mcp-server/bin/index.js:64:14) at Module._compile (node:internal/modules/cjs/loader:1781:14) at Object..js (node:internal/modules/cjs/loader:1913:10) at Module.load…)"
+  ]
+}

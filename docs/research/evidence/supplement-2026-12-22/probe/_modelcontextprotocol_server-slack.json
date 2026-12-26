@@ -1,0 +1,16 @@
+{
+  "version": "0.2.1",
+  "mode": "probe",
+  "configs": [
+    "/home/claude/scan50/cfg/_modelcontextprotocol_server-slack.json"
+  ],
+  "servers": [
+    "_modelcontextprotocol_server-slack"
+  ],
+  "tools_seen": 8,
+  "protocols": {
+    "_modelcontextprotocol_server-slack": "2024-11-05"
+  },
+  "findings": [],
+  "notes": []
+}

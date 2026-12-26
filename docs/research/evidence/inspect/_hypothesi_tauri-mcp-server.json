@@ -1,0 +1,16 @@
+{
+  "version": "0.2.1",
+  "mode": "inspect",
+  "configs": [
+    "/home/claude/scan50/cfg/_hypothesi_tauri-mcp-server.json"
+  ],
+  "servers": [
+    "_hypothesi_tauri-mcp-server"
+  ],
+  "tools_seen": 19,
+  "protocols": {
+    "_hypothesi_tauri-mcp-server": "2025-11-25"
+  },
+  "findings": [],
+  "notes": []
+}

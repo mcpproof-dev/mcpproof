@@ -1,0 +1,16 @@
+{
+  "version": "0.2.1",
+  "mode": "probe",
+  "configs": [
+    "/home/claude/scan50/cfg/mongodb-mcp-server.json"
+  ],
+  "servers": [
+    "mongodb-mcp-server"
+  ],
+  "tools_seen": 27,
+  "protocols": {
+    "mongodb-mcp-server": "2026-07-28"
+  },
+  "findings": [],
+  "notes": []
+}

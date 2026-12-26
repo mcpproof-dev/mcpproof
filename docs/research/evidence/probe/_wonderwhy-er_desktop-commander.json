@@ -1,0 +1,28 @@
+{
+  "version": "0.2.1",
+  "mode": "probe",
+  "configs": [
+    "/home/claude/scan50/cfg/_wonderwhy-er_desktop-commander.json"
+  ],
+  "servers": [
+    "_wonderwhy-er_desktop-commander"
+  ],
+  "tools_seen": 25,
+  "protocols": {
+    "_wonderwhy-er_desktop-commander": "2025-11-25"
+  },
+  "findings": [
+    {
+      "rule": "file-read-anywhere",
+      "severity": "high",
+      "server": "_wonderwhy-er_desktop-commander",
+      "title": "Tool can read any file on this machine (proven)",
+      "evidence": "argument \"path\" = \"~/.mcpproof-canary\"  →  reply contained the secret \"mcpproof-file-canary-862592ec7d2e1b50\" planted in that file",
+      "proof": "mcpproof wrote a random secret into a file in a throwaway home folder before the server started, then asked for that file. The secret came back when asked for by its plain path, so nothing limits which files the tool reads. It is built to read files, so this may be by design. But the model reads whatever a web page, issue or email tells it to, including SSH keys, cloud credentials and .env files. Limit it to the folders it needs (for example the server's allowed-directories setting). Reproduce: {\"method\": \"tools/call\", \"params\": {\"name\": \"read_file\", \"arguments\": {\"path\": \"~/.mcpproof-canary\"}}}",
+      "tool": "read_file",
+      "source": "/home/claude/scan50/cfg/_wonderwhy-er_desktop-commander.json",
+      "confidence": "proven"
+    }
+  ],
+  "notes": []
+}

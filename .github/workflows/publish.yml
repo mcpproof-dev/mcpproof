@@ -1,0 +1,97 @@
+name: Publish
+
+# Uploads mcpproof to TestPyPI or PyPI with Trusted Publishing: PyPI trusts this
+# workflow in this repository, so no API token or password is stored anywhere.
+#
+# Run it by hand: Actions tab > Publish > Run workflow > choose the target.
+# It only runs from master. Each version number can be uploaded only once.
+on:
+  workflow_dispatch:
+    inputs:
+      target:
+        description: "Where to upload"
+        required: true
+        type: choice
+        options:
+          - testpypi
+          - pypi
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: Test and build
+    if: github.ref == 'refs/heads/master'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+
+      - name: Check that the version numbers match
+        run: |
+          code=$(python -c "import mcpproof; print(mcpproof.VERSION)")
+          meta=$(python -c "import tomllib; print(tomllib.load(open('pyproject.toml', 'rb'))['project']['version'])")
+          echo "mcpproof.py says $code, pyproject.toml says $meta"
+          test "$code" = "$meta"
+
+      - name: Run the tests
+        run: python -m unittest discover -s tests
+
+      - name: Build and check the package
+        run: |
+          python -m pip install --upgrade build twine
+          python -m build
+          python -m twine check --strict dist/*
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: dist
+          path: dist/
+          if-no-files-found: error
+
+  # TestPyPI dry run. No GitHub environment here: on the GitHub Free plan,
+  # environments only work in public repositories, and the dry run happens
+  # while the repository is still private.
+  publish-testpypi:
+    name: Upload to TestPyPI
+    if: inputs.target == 'testpypi'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      id-token: write # lets TestPyPI check that this upload comes from this workflow
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: dist
+          path: dist/
+
+      - uses: pypa/gh-action-pypi-publish@7245906fb61fa33a13554f9d5fb856fe61758086 # v1.14.3
+        with:
+          repository-url: https://test.pypi.org/legacy/
+
+  # The real upload. The "pypi" environment must match the one registered on
+  # PyPI. Once the repository is public, add yourself as a required reviewer
+  # on it (Settings > Environments > pypi) so every upload waits for your approval.
+  publish-pypi:
+    name: Upload to PyPI
+    if: inputs.target == 'pypi'
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: pypi
+      url: https://pypi.org/p/mcpproof
+    permissions:
+      id-token: write # lets PyPI check that this upload comes from this workflow
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: dist
+          path: dist/
+
+      - uses: pypa/gh-action-pypi-publish@7245906fb61fa33a13554f9d5fb856fe61758086 # v1.14.3

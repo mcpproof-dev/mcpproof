@@ -1,0 +1,16 @@
+{
+  "version": "0.2.1",
+  "mode": "inspect",
+  "configs": [
+    "/home/claude/scan50/cfg/_pandacss_mcp.json"
+  ],
+  "servers": [
+    "_pandacss_mcp"
+  ],
+  "tools_seen": 0,
+  "protocols": {},
+  "findings": [],
+  "notes": [
+    "_pandacss_mcp: could not inspect (server exited: at createNodeDriver (file:///opt/mcp50/_pandacss_mcp/node_modules/@pandacss/compiler/dist/chunk-FCGSAHPD.js:851:24) at startMcpServer (/opt/mcp50/_pandacss_mcp/node_modules/@pandacss/mcp/dist/cli.js:269:61) at Object.run (/opt/mcp50/_pandacss_mcp/node_modules/@pandacss/mcp/dist/cli.j…)"
+  ]
+}

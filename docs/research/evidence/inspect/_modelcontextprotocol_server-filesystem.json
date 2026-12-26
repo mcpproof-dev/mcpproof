@@ -1,0 +1,16 @@
+{
+  "version": "0.2.1",
+  "mode": "inspect",
+  "configs": [
+    "/home/claude/scan50/cfg/_modelcontextprotocol_server-filesystem.json"
+  ],
+  "servers": [
+    "_modelcontextprotocol_server-filesystem"
+  ],
+  "tools_seen": 16,
+  "protocols": {
+    "_modelcontextprotocol_server-filesystem": "2026-07-28"
+  },
+  "findings": [],
+  "notes": []
+}

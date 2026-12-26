@@ -1,0 +1,16 @@
+{
+  "version": "0.2.1",
+  "mode": "probe",
+  "configs": [
+    "/home/claude/scan50/cfg/_playwright_mcp.json"
+  ],
+  "servers": [
+    "_playwright_mcp"
+  ],
+  "tools_seen": 25,
+  "protocols": {
+    "_playwright_mcp": "2025-11-25"
+  },
+  "findings": [],
+  "notes": []
+}

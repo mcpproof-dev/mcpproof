@@ -1,0 +1,16 @@
+{
+  "version": "0.2.1",
+  "mode": "inspect",
+  "configs": [
+    "/home/claude/scan50/cfg/_sap-ux_fiori-mcp-server.json"
+  ],
+  "servers": [
+    "_sap-ux_fiori-mcp-server"
+  ],
+  "tools_seen": 9,
+  "protocols": {
+    "_sap-ux_fiori-mcp-server": "2025-11-25"
+  },
+  "findings": [],
+  "notes": []
+}

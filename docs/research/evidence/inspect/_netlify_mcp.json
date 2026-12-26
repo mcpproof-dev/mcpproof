@@ -1,0 +1,16 @@
+{
+  "version": "0.2.1",
+  "mode": "inspect",
+  "configs": [
+    "/home/claude/scan50/cfg/_netlify_mcp.json"
+  ],
+  "servers": [
+    "_netlify_mcp"
+  ],
+  "tools_seen": 11,
+  "protocols": {
+    "_netlify_mcp": "2026-07-28"
+  },
+  "findings": [],
+  "notes": []
+}

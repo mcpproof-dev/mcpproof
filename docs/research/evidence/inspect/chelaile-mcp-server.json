@@ -1,0 +1,16 @@
+{
+  "version": "0.2.1",
+  "mode": "inspect",
+  "configs": [
+    "/home/claude/scan50/cfg/chelaile-mcp-server.json"
+  ],
+  "servers": [
+    "chelaile-mcp-server"
+  ],
+  "tools_seen": 15,
+  "protocols": {
+    "chelaile-mcp-server": "2025-11-25"
+  },
+  "findings": [],
+  "notes": []
+}

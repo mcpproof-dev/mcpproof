@@ -1,0 +1,18 @@
+{
+  "version": "0.2.1",
+  "mode": "inspect",
+  "configs": [
+    "/home/claude/scan50/cfg/_supabase_mcp-server-supabase.json"
+  ],
+  "servers": [
+    "_supabase_mcp-server-supabase"
+  ],
+  "tools_seen": 0,
+  "protocols": {
+    "_supabase_mcp-server-supabase": "2026-07-28"
+  },
+  "findings": [],
+  "notes": [
+    "_supabase_mcp-server-supabase: could not inspect (tools/list failed: fetch failed)"
+  ]
+}
